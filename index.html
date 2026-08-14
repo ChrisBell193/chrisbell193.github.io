@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chris Bell — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#about" class="nav-name">Chris Bell</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Personal Info -->
+    <section id="about" class="section">
+      <h1>Chris Bell</h1>
+      <p class="tagline">Data Science graduate student building end-to-end pipelines and ML systems</p>
+      <p>
+        I'm a Master's student in Data Science at Willamette University, expected to
+        graduate in Aug 2026 with a 3.95 GPA. My coursework spans machine
+        learning, data engineering, data visualization, statistics, and data ethics.
+        I've put that foundation to work building end-to-end pipelines and
+        benchmarking models on real-world datasets. I got my start in data science
+        through a bootcamp at Le Wagon Tokyo, later returning as a Teaching Assistant
+        before pursuing my Master's.
+      </p>
+      <p>
+        I'm most interested in work that involves large, messy datasets. Projects that 
+        include tuning models, improving performance, and turning that output into decisions 
+        that actually move a business forward are exciting to me. I'm comfortable working 
+        across the full pipeline, from raw data to a benchmarked model, and I can 
+        communicate results clearly to non-technical stakeholders when that's what a 
+        project needs.
+      </p>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" class="section">
+      <h2>Resume</h2>
+      <p>
+        <a href="resume.pdf" class="resume-link" download>Download my resume (PDF)</a>
+      </p>
+      <embed src="resume.pdf" type="application/pdf" width="100%" height="800px" />
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>Capstone — How Job Automatability Relates to County Purchasing Power <span class="status">In Progress</span></h3>
+        <p>
+          <strong>What it is:</strong> A study of how job automatability risk relates to housing
+          affordability across U.S. counties, using a panel of roughly 40,000 county-year
+          observations built by joining multiple PostgreSQL tables into an analysis-ready dataset.
+        </p>
+        <p>
+          <strong>What I did:</strong> Co-built the full data pipeline in pair collaboration with
+          Julian Pacheco, then built and benchmarked four regression approaches (OLS, Ridge,
+          Random Forest, Neural Network), improving explained variance from ~61% to ~84%.
+          Used permutation importance to identify non-linear relationships between automatability
+          and affordability, and presented the findings via a public research poster for a
+          non-technical audience.
+        </p>
+        <p>
+          <strong>Tools:</strong> Python, SQL/PostgreSQL, scikit-learn, TensorFlow
+        </p>
+        <p class="project-links">
+          <a href="https://wu-msds-capstones.github.io/project-writeup-chris-and-julian/" target="_blank" rel="noopener">Project write-up</a> ·
+          <a href="https://github.com/wu-msds-capstones/project-writeup-chris-and-julian" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Beyond the Grid</h3>
+        <p>
+          <strong>What it was:</strong> An interactive dashboard examining whether U.S. states put
+          renewable energy dollars where their climate potential is strongest. Every state gets a
+          yearly score (2008–2023) comparing actual renewable investment to resource potential,
+          with 12 countries included for international context. Rather than a static write-up,
+          the full methodology and results are explorable directly in the dashboard.
+        </p>
+        <p>
+          <strong>What I did:</strong> Built as a final project for a data engineering course,
+          co-developed with Julian Pacheco.
+        </p>
+        <p class="project-links">
+          <a href="https://beyond-the-grid.julian-pacheco.com/" target="_blank" rel="noopener">Live dashboard</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Drowsiness Detection Computer Vision App</h3>
+        <p>
+          <strong>What it was:</strong> An end-to-end computer vision system that detects driver
+          drowsiness in real time using a YOLO-based model.
+        </p>
+        <p>
+          <strong>What I did:</strong> Handled preprocessing, labeling validation, and iterative
+          QA checks to improve model reliability, then deployed the model to the cloud with a
+          working live camera feed demo.
+        </p>
+        <p>
+          <strong>Tools:</strong> Python, YOLO, cloud deployment
+        </p>
+        <p class="project-links">
+          <a href="https://chrisbell193-xe5yuspgzkrykgqbbke8bc.streamlit.app/" target="_blank" rel="noopener">Live demo</a> ·
+          <a href="https://github.com/ChrisBell193/Siesta_Sentry" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:bellchris194@gmail.com">bellchris194@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/chris-bell-1263171b3" target="_blank" rel="noopener">linkedin.com/in/chris-bell-1263171b3</a></li>
+        <li>GitHub: <a href="https://github.com/ChrisBell193" target="_blank" rel="noopener">github.com/ChrisBell193</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Chris Bell</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
